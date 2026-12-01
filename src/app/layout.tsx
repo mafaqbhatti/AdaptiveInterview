@@ -17,12 +17,12 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "InterviewIQ — AI Mock Interviews",
-    template: "%s · InterviewIQ",
+    default: "AdaptiveInterview — AI Mock Interviews",
+    template: "%s · AdaptiveInterview",
   },
   description:
     "Practice real, adaptive voice interviews with an AI engineering manager that listens, follows up, and gives evidence-based feedback.",
-  applicationName: "InterviewIQ",
+  applicationName: "AdaptiveInterview",
 };
 
 export const viewport: Viewport = {

@@ -13,7 +13,7 @@
 # extension) to the database via DIRECT_URL before each build.
 services:
   - type: web
-    name: interviewiq
+    name: adaptiveinterview
     runtime: node
     plan: free
     region: ohio

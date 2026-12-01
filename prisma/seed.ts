@@ -4,7 +4,7 @@ import bcrypt from "bcryptjs";
 const prisma = new PrismaClient();
 
 async function main() {
-  const email = "demo@interviewiq.dev";
+  const email = "demo@adaptiveinterview.dev";
   const passwordHash = await bcrypt.hash("demo1234", 12);
 
   await prisma.user.upsert({

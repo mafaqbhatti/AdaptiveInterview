@@ -1,16 +1,10 @@
 <div align="center">
 
-# InterviewIQ — AI-Powered Personalized Mock Interviews
+# AdaptiveInterview — AI-Powered Personalized Mock Interviews
 
 **A live, voice-first AI interviewer that listens, asks sharp follow-ups, adapts difficulty in real time, and returns an evidence-backed scorecard.**
 
 Not a chatbot. Not a question bank. A reasoning engine that evaluates before it speaks.
-
-### [▶ Try it live](https://interviewiq-24h3.onrender.com)
-
-Demo login: `demo@interviewiq.dev` / `demo1234` — or create your own free account.
-
-<sub>Hosted on a free instance that sleeps when idle — the first load can take ~30–60s to wake. Everything after is instant.</sub>
 
 <br/>
 
@@ -34,7 +28,7 @@ Demo login: `demo@interviewiq.dev` / `demo1234` — or create your own free acco
 
 ## Overview
 
-InterviewIQ is a full-stack, production-grade platform that runs realistic technical
+AdaptiveInterview is a full-stack, production-grade platform that runs realistic technical
 interviews by voice. You speak your answers; it transcribes them, reasons about
 their quality, decides what to ask next, and speaks the next question back —
 then delivers a detailed report where every score is justified by direct quotes
@@ -197,7 +191,7 @@ src/
 **Prerequisites:** Node 20+, Docker.
 
 ```bash
-git clone https://github.com/adididev/InterviewIQ.git && cd InterviewIQ
+git clone https://github.com/mafaqbhatti/AdaptiveInterview.git && cd AdaptiveInterview
 cp .env.example .env          # 1. add a JWT_SECRET (and GROQ_API_KEY for AI)
 npm install                   # 2. install deps (also generates the Prisma client)
 npm run db:up                 # 3. start PostgreSQL + pgvector (Docker)
@@ -205,7 +199,7 @@ npm run db:push               # 4. create the schema
 npm run dev                   # 5. http://localhost:3000
 ```
 
-Optional demo account: `npm run db:seed` → `demo@interviewiq.dev` / `demo1234`.
+Optional demo account: `npm run db:seed` → `demo@adaptiveinterview.dev` / `demo1234`.
 
 Without `GROQ_API_KEY`, auth, resume upload, and database flows all work and
 voice uses the browser engines; the interviewer's questions and reports need
@@ -233,10 +227,9 @@ Provider keys never reach the browser: Deepgram uses a short-lived token
 
 The app runs as a **persistent Node server** (`next start`) so the native
 embedding runtime loads once and semantic resume search stays fully functional.
-It's live at **[interviewiq-24h3.onrender.com](https://interviewiq-24h3.onrender.com)**,
-deployed on [Render](https://render.com) (see [`render.yaml`](render.yaml)) with a
+It is configured for [Render](https://render.com) (see [`render.yaml`](render.yaml)) with a
 [Neon](https://neon.tech) Postgres database (pgvector enabled). Every push to `main`
-redeploys automatically.
+redeploys automatically once connected.
 
 Serverless hosts such as Vercel aren't a fit: the native ONNX runtime exceeds
 function size limits and the embedding model needs a writable disk.

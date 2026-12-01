@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// InterviewIQ — Data model (Phase 2)
+// AdaptiveInterview — Data model (Phase 2)
 //
 // Design notes:
 //  • The relational spine is User → Interview → (turns / evaluations / topics)

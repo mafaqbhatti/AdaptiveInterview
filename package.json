@@ -1,13 +1,13 @@
 {
-  "name": "interviewiq",
+  "name": "adaptiveinterview",
   "version": "1.0.0",
   "private": true,
   "license": "MIT",
   "description": "Production-grade AI-powered voice mock interview platform",
-  "homepage": "https://interviewiq-24h3.onrender.com",
+  "homepage": "https://github.com/mafaqbhatti/AdaptiveInterview#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/adididev/InterviewIQ.git"
+    "url": "https://github.com/mafaqbhatti/AdaptiveInterview.git"
   },
   "scripts": {
     "dev": "next dev",
